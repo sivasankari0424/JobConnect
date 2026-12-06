@@ -1,0 +1,162 @@
+
+.applications-page {
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding: 40px 20px;
+}
+
+.applications-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.applications-container h1 {
+  text-align: center;
+  color: #25234a;
+  font-size: 36px;
+  margin: 25px 0 10px;
+}
+
+.applications-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.applications-back-btn {
+  padding: 10px 18px;
+  background: #6250b5;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.applications-back-btn:hover {
+  background: #493a91;
+}
+
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.application-card {
+  background: white;
+  border: 1px solid #e4e4ef;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.application-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.application-header h2 {
+  color: #25234a;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.application-company {
+  color: #6250b5;
+  font-weight: 600;
+}
+
+.application-status {
+  display: inline-block;
+  align-self: flex-start;
+  text-align: left;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.status-applied {
+  background: #e8f0ff;
+  color: #2858a5;
+}
+
+.status-review {
+  background: #fff3d6;
+  color: #946200;
+}
+
+.status-shortlisted {
+  background: #e1f7e9;
+  color: #197a43;
+}
+
+.status-rejected {
+  background: #ffe5e5;
+  color: #b32626;
+}
+
+.status-withdrawn {
+  background: #eeeeee;
+  color: #666666;
+}
+
+.application-details {
+  margin-top: 20px;
+  border-top: 1px solid #eeeeee;
+  padding-top: 15px;
+}
+
+.application-details p {
+  color: #555;
+  margin: 10px 0;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.applications-loading,
+.applications-error {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.applications-error {
+  color: #d32f2f;
+}
+
+.applications-empty {
+  text-align: center;
+  padding: 50px 20px;
+  background: white;
+  border-radius: 12px;
+}
+
+.applications-empty h2 {
+  color: #25234a;
+  margin-bottom: 10px;
+}
+
+.applications-empty p {
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .applications-page {
+    padding: 20px 12px;
+  }
+
+  .application-card {
+    padding: 18px;
+  }
+
+  .application-header h2 {
+    font-size: 19px;
+  }
+
+  .application-status {
+    font-size: 12px;
+  }
+}

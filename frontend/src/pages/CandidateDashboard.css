@@ -1,0 +1,428 @@
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #172554;
+}
+
+.dashboard-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-navbar .logo {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.dashboard-navbar .logo span {
+  color: #2563eb;
+}
+
+.logout-btn {
+  padding: 11px 24px;
+  background: #2563eb;
+  color: white;
+  border-radius: 7px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.dashboard-content {
+  max-width: 1150px;
+  margin: auto;
+  padding: 55px 25px;
+}
+
+.welcome-section {
+  margin-bottom: 40px;
+}
+
+.dashboard-tag {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.welcome-section h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+  color: #172554;
+}
+.welcome-section p {
+  color: #64748b;
+}
+
+.welcome-section p:last-child {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.candidate-overview-title {
+  color: #172554;
+  font-size: 23px;
+  margin: 30px 0 20px;
+}
+
+/* Candidate statistics */
+
+.candidate-statistics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.candidate-stat-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #2563eb;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.candidate-stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.candidate-stat-card h3 {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.candidate-stat-card p {
+  color: #2563eb;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Dashboard Profile Completion */
+
+.dashboard-profile-completion {
+  background: white;
+  padding: 28px;
+  margin: 30px 0 40px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.dashboard-profile-header h2 {
+  font-size: 21px;
+  margin: 0 0 8px;
+  color: #172554;
+}
+
+.dashboard-profile-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.dashboard-profile-header strong {
+  color: #2563eb;
+  font-size: 28px;
+  white-space: nowrap;
+}
+
+.dashboard-progress-background {
+  width: 100%;
+  height: 13px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.dashboard-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.dashboard-profile-message {
+  color: #64748b;
+  font-size: 14px;
+  margin: 14px 0;
+}
+
+.dashboard-profile-btn {
+  margin-top: 5px;
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dashboard-profile-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Recent Applications */
+
+.dashboard-recent-applications {
+  background: white;
+  padding: 28px;
+  margin: 30px 0 40px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.recent-applications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.recent-applications-header h2 {
+  color: #172554;
+  font-size: 21px;
+  margin: 0 0 8px;
+}
+
+.recent-applications-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.view-all-applications-btn {
+  padding: 11px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.view-all-applications-btn:hover {
+  background: #1d4ed8;
+}
+
+.recent-applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.recent-application-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recent-application-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.recent-application-details h3 {
+  color: #172554;
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.recent-application-details p {
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0 0 7px;
+}
+
+.recent-application-details span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.recent-application-details small {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.application-status-badge {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-applied {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-under-review {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-shortlisted {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-withdrawn {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.status-unknown {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.recent-applications-message {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  padding: 18px 0;
+  margin: 0;
+}
+
+/* Candidate action cards */
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.dashboard-card h2 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.dashboard-card p {
+  color: #64748b;
+  margin-bottom: 22px;
+  line-height: 1.5;
+}
+
+.dashboard-card button {
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.dashboard-card button:hover,
+.logout-btn:hover {
+  background: #1d4ed8;
+}
+
+.dashboard-footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+  background: white;
+  margin-top: 30px;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+  .candidate-statistics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .dashboard-stats,
+  .candidate-statistics {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-section h1 {
+    font-size: 27px;
+  }
+
+  .dashboard-content {
+    padding: 35px 18px;
+  }
+
+  .dashboard-profile-completion {
+    padding: 22px;
+  }
+
+  .dashboard-profile-header h2 {
+    font-size: 19px;
+  }
+
+  .dashboard-profile-header strong {
+    font-size: 24px;
+  }
+
+  .dashboard-recent-applications {
+    padding: 20px;
+  }
+
+  .recent-applications-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .recent-application-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .view-all-applications-btn {
+    width: 100%;
+  }
+}

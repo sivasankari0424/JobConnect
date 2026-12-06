@@ -1,0 +1,275 @@
+
+.job-listings-page {
+  min-height: 100vh;
+  background: #f4f7fc;
+  color: #1e293b;
+  padding-bottom: 40px;
+  box-sizing: border-box;
+}
+
+.jobs-header {
+  background: #ffffff;
+  padding: 45px 7%;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.jobs-header h1 {
+  color: #1e3a8a;
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+.jobs-header p {
+  color: #64748b;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.jobs-header input {
+  width: 320px;
+  max-width: 90%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  margin-right: 12px;
+  box-sizing: border-box;
+}
+
+.jobs-header input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.jobs-header button {
+  padding: 14px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.jobs-header button:hover {
+  background: #1d4ed8;
+}
+
+.jobs-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 25px;
+  box-sizing: border-box;
+}
+
+.listing-card {
+  background: #ffffff;
+  padding: 28px;
+  margin-bottom: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+  text-align: left;
+}
+
+.listing-card h2 {
+  color: #1e3a8a;
+  font-size: 23px;
+  margin: 0 0 18px;
+}
+
+.listing-card p {
+  color: #64748b;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.listing-card strong {
+  color: #334155;
+}
+
+.job-description {
+  margin-top: 15px;
+  white-space: pre-wrap;
+}
+
+.apply-job-btn {
+  padding: 12px 24px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+
+.apply-job-btn:hover {
+  background: #1d4ed8;
+}
+
+.apply-job-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.application-status {
+  margin-top: 15px;
+  padding: 14px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+   text-align: left;
+}
+
+.application-status button {
+  padding: 9px 15px;
+  background: #e0e7ff;
+  color: #1e40af;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+.application-status p {
+  margin: 10px 0 0;
+  color: #334155;
+}
+
+.application-form {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.application-form h2 {
+  color: #1e3a8a;
+  font-size: 22px;
+  margin: 0 0 22px;
+}
+
+.application-form form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.job-application-label {
+  display: block;
+  text-align: left;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.application-form textarea {
+  width: 100%;
+  min-height: 140px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #1e293b;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.application-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.application-form form p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 8px 0 15px;
+}
+
+.application-form form button {
+  padding: 12px 20px;
+  margin: 5px 0;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.application-form form button:hover {
+  background: #1d4ed8;
+}
+
+.application-form form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.application-form form button[type="button"] {
+  background: #64748b;
+}
+
+.application-form form button[type="button"]:hover {
+  background: #475569;
+}
+
+@media (max-width: 600px) {
+  .jobs-header {
+    padding: 30px 18px;
+  }
+
+  .jobs-header h1 {
+    font-size: 27px;
+  }
+
+  .jobs-header input {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 15px;
+  }
+
+  .jobs-header button {
+    width: 100%;
+  }
+
+  .jobs-container {
+    margin: 25px auto;
+    padding: 0 14px;
+  }
+
+  .listing-card {
+    padding: 20px 16px;
+  }
+
+  .listing-card h2 {
+    font-size: 20px;
+  }
+
+  .application-form {
+    margin: 20px 14px;
+    padding: 20px 16px;
+  }
+
+  .application-form h2 {
+    font-size: 20px;
+  }
+
+  .application-form form button {
+    width: 100%;
+  }
+}

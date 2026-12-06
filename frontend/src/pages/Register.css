@@ -1,0 +1,145 @@
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(120deg, #eff6ff, #dbeafe);
+  box-sizing: border-box;
+}
+
+.register-card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(37, 99, 235, 0.12);
+}
+
+.register-card h1 {
+  color: #172554;
+  font-size: 30px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.register-subtitle {
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-card label {
+  display: block;
+  text-align: left;
+  color: #334155;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.register-card input,
+.register-card select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  margin-bottom: 22px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+}
+
+.register-card input:focus,
+.register-card select:focus {
+  border-color: #2563eb;
+}
+
+.register-card form button {
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.register-card form button:hover {
+  background: #1d4ed8;
+}
+
+.register-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.register-success {
+  margin-top: 15px;
+  color: #15803d;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.register-error {
+  margin-top: 15px;
+  color: #dc2626;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.register-login-link {
+  margin-top: 25px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.register-login-link a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-login-link a:hover {
+  text-decoration: underline;
+}
+
+.register-back-btn {
+  display: block;
+  width: fit-content;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 22px 0 0;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-back-btn:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 28px 22px;
+  }
+
+  .register-card h1 {
+    font-size: 26px;
+  }
+}
